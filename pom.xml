@@ -40,7 +40,7 @@
     <!-- jackson-core/databind 2.21.4/2.21.5 → HIGH CVEs fixed in 2.21.7.
          Import the Jackson 2 and Jackson 3 BOMs ahead of spring-boot-dependencies so the whole lines move. -->
     <jackson2.version>2.21.8</jackson2.version>
-    <jackson3.version>3.1.8</jackson3.version>
+    <jackson3.version>3.1.9</jackson3.version>
     <!-- CVE-2026-104721 (SiftingAppender path traversal); Spring Boot 4.0.9 still manages 1.5.x -->
     <logback.version>1.6.5</logback.version>
 
