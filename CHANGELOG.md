@@ -1,5 +1,42 @@
 # Changelog
 
+## [2.0.0](https://github.com/Azure/osdu-spi-partition/compare/v1.3.4...v2.0.0) (2026-12-01)
+
+
+### 🐛 Bug Fixes
+
+* Sync upstream changes from f5cfc2df ([2340e1c](https://github.com/Azure/osdu-spi-partition/commit/2340e1c514474d9393e3cb4b04eb4d859b91c2a6))
+
+
+### 📚 Documentation
+
+* Note 2.0.0 version alignment in README ([3dfc518](https://github.com/Azure/osdu-spi-partition/commit/3dfc5182e7b4755d2a71da0cc5fa7c9ed79ee354))
+* Note 2.0.0 version alignment in README ([54817d0](https://github.com/Azure/osdu-spi-partition/commit/54817d0b51109b0718419866386c7da2dffff517))
+
+
+### 🔧 Miscellaneous
+
+* Generate filtered upstream tree ([c7c8f97](https://github.com/Azure/osdu-spi-partition/commit/c7c8f9778b9d6b7bd4b9aac8476141aff970b176))
+* **notice:** Refresh NOTICE from Component Governance ([2d97f02](https://github.com/Azure/osdu-spi-partition/commit/2d97f02091ff15f1dbf88855a6f9b6ca241fcc2b))
+* **notice:** Refresh NOTICE from Component Governance ([5814015](https://github.com/Azure/osdu-spi-partition/commit/5814015d7e45310900af7996ba220b07dc6ada11))
+* Sync template updates ([49fa336](https://github.com/Azure/osdu-spi-partition/commit/49fa3361b818ae8d63cff57e49d1593b61b4525e))
+* Sync template updates ([c83ae73](https://github.com/Azure/osdu-spi-partition/commit/c83ae7399c185ca68dba274811acf7d59ca8ae49))
+* Sync template updates ([8af8b12](https://github.com/Azure/osdu-spi-partition/commit/8af8b12e01336078e098417fdcb44845b6ccbdb1))
+* Sync template updates ([0ce70e9](https://github.com/Azure/osdu-spi-partition/commit/0ce70e929d55df691160d4d47da0953693d1ee03))
+* Sync template updates ([c2ee241](https://github.com/Azure/osdu-spi-partition/commit/c2ee241897a48c4e420431e6182fb9011b8e125b))
+* Sync template updates ([e69553a](https://github.com/Azure/osdu-spi-partition/commit/e69553a52e2605d04ac54825b4cd63c58b5ba92c))
+* **template-sync:** Sync template updates 2026-11-16 ([c5aa806](https://github.com/Azure/osdu-spi-partition/commit/c5aa80645f9067ae7811844f1508450210af0caa))
+* **template-sync:** Sync template updates 2026-11-23 ([1800315](https://github.com/Azure/osdu-spi-partition/commit/18003157ea03b84e21bb5e392a511750d181e48e))
+* **template-sync:** Sync template updates 2026-11-23 ([9d8d8cd](https://github.com/Azure/osdu-spi-partition/commit/9d8d8cd950b39a291a541c94e32699186aa37794))
+* **template-sync:** Sync template updates 2026-11-25 ([707f9c5](https://github.com/Azure/osdu-spi-partition/commit/707f9c5af3f8d3186d9a9df912c2a81b8c7d6555))
+* **template-sync:** Sync template updates 2026-11-27 ([50b7b0d](https://github.com/Azure/osdu-spi-partition/commit/50b7b0dfb05c4c21d2a217ee71dfc454a907e1ad))
+* **template-sync:** Sync template updates 2026-11-30 ([277eba6](https://github.com/Azure/osdu-spi-partition/commit/277eba63d97bcf90fdb53a8d0e4877b01ad8055c))
+
+
+### 🔨 Build System
+
+* **azure:** Upgrade core-lib-azure to 5.0.0 for Spring Boot 4 ([44d2d64](https://github.com/Azure/osdu-spi-partition/commit/44d2d641fb801de10ea49841e61f68871c8950cb))
+
 ## [1.3.4](https://github.com/Azure/osdu-spi-partition/compare/v1.3.3...v1.3.4) (2026-11-07)
 
 
