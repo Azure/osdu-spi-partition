@@ -9,6 +9,9 @@
 
 Partition keeps the registry of data partitions and each partition's properties, which other services look up at request time to find that partition's Azure resources.
 
+> [!NOTE]
+> Version 2.0.0 aligns version numbers across the OSDU SPI service repositories. The major bump does not by itself mark a breaking change.
+
 ## At a glance
 
 | | |
