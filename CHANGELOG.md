@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.0.1](https://github.com/Azure/osdu-spi-partition/compare/v2.0.0...v2.0.1) (2026-12-18)
+
+
+### 🔧 Miscellaneous
+
+* **notice:** Refresh NOTICE from Component Governance ([6dc22b4](https://github.com/Azure/osdu-spi-partition/commit/6dc22b4ad5c6cf74a89e65ddf5cbf7bcd76b7a2b))
+* **notice:** Refresh NOTICE from Component Governance ([d04edba](https://github.com/Azure/osdu-spi-partition/commit/d04edba94c7bb817a9a701c1e7a77314c4f91825))
+* Sync template updates ([3497dad](https://github.com/Azure/osdu-spi-partition/commit/3497dade8e5ade8eccd8aac791615b51bb0188c8))
+* Sync template updates ([94e53a9](https://github.com/Azure/osdu-spi-partition/commit/94e53a90e88f186a2e74c6063f4702e0e0fc13a3))
+* **template-sync:** Sync template updates (updated 2026-12-12) ([e31fb37](https://github.com/Azure/osdu-spi-partition/commit/e31fb37e616fd158fff17133b5909cd18c869e9a))
+* **template-sync:** Sync template updates (updated 2026-12-18) ([685d8fb](https://github.com/Azure/osdu-spi-partition/commit/685d8fbfd12e3072b99f26095f65132692e66807))
+
 ## [2.0.0](https://github.com/Azure/osdu-spi-partition/compare/v1.3.4...v2.0.0) (2026-12-01)
 
 
